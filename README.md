@@ -6,5 +6,9 @@
 [![last_commit](https://img.shields.io/github/last-commit/gkiokan/korg-set-manager)](https://github.com/Gkiokan/korg-set-manager)
 
 <p align="center">
-  <img src=".github/thumbnail.png" alt="Pimp My KORG" width="640">
+  <img src=".github/screenshot-start.png" alt="KORG Set Manager: the start view" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://pimpmykorg.com"><img src=".github/thumbnail.png" alt="Pimp My KORG" width="640"></a>
 </p>
